@@ -1,6 +1,6 @@
 # 📝 202. Happy Number (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/happy-number)
+🔗 [Problem Link](https://leetcode.com/problems/happy-number/)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-Go-blue)
 
@@ -8,8 +8,8 @@
 Hash Table, Math, Two Pointers, Floyd's Cycle Finding Algorithm
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 0 ms
+- **Memory:** 4.8 MB
 
 ---
 
@@ -28,7 +28,7 @@ A  **happy number**  is a number defined by the following process:
 
 Return  `true`   *if*   `n`   *is a happy number, and*   `false`   *if not* .
 
-OriginalGo **Example 1:**
+**Example 1:**
 
 ```
 Input: n = 19
